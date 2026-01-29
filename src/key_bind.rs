@@ -63,16 +63,16 @@ pub fn key_binds() -> HashMap<KeyBind, Action> {
     bind!([Ctrl, Shift], Key::Character("7".into()), TabActivate6);
     bind!([Ctrl, Shift], Key::Character("8".into()), TabActivate7);
     bind!([Ctrl, Shift], Key::Character("9".into()), TabActivate8);
-    // Alt+# also activates tabs by index (works better with numpad keys)
-    bind!([Alt], Key::Character("1".into()), TabActivate0);
-    bind!([Alt], Key::Character("2".into()), TabActivate1);
-    bind!([Alt], Key::Character("3".into()), TabActivate2);
-    bind!([Alt], Key::Character("4".into()), TabActivate3);
-    bind!([Alt], Key::Character("5".into()), TabActivate4);
-    bind!([Alt], Key::Character("6".into()), TabActivate5);
-    bind!([Alt], Key::Character("7".into()), TabActivate6);
-    bind!([Alt], Key::Character("8".into()), TabActivate7);
-    bind!([Alt], Key::Character("9".into()), TabActivate8);
+    // Also accept shifted character versions for numpad compatibility
+    bind!([Ctrl, Shift], Key::Character("!".into()), TabActivate0);
+    bind!([Ctrl, Shift], Key::Character("@".into()), TabActivate1);
+    bind!([Ctrl, Shift], Key::Character("#".into()), TabActivate2);
+    bind!([Ctrl, Shift], Key::Character("$".into()), TabActivate3);
+    bind!([Ctrl, Shift], Key::Character("%".into()), TabActivate4);
+    bind!([Ctrl, Shift], Key::Character("^".into()), TabActivate5);
+    bind!([Ctrl, Shift], Key::Character("&".into()), TabActivate6);
+    bind!([Ctrl, Shift], Key::Character("*".into()), TabActivate7);
+    bind!([Ctrl, Shift], Key::Character("(".into()), TabActivate8);
 
     // Ctrl+0, Ctrl+-, and Ctrl+= are not special keys for terminals and are free to use
     bind!([Ctrl], Key::Character("0".into()), ZoomReset);
