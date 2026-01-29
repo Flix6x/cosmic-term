@@ -63,7 +63,7 @@ pub fn key_binds() -> HashMap<KeyBind, Action> {
     bind!([Ctrl, Shift], Key::Character("7".into()), TabActivate6);
     bind!([Ctrl, Shift], Key::Character("8".into()), TabActivate7);
     bind!([Ctrl, Shift], Key::Character("9".into()), TabActivate8);
-    // Also accept shifted character versions for numpad compatibility
+    // Also accept shifted character versions (some systems report these instead of digits with Shift)
     bind!([Ctrl, Shift], Key::Character("!".into()), TabActivate0);
     bind!([Ctrl, Shift], Key::Character("@".into()), TabActivate1);
     bind!([Ctrl, Shift], Key::Character("#".into()), TabActivate2);
