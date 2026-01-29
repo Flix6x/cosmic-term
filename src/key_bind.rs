@@ -63,6 +63,16 @@ pub fn key_binds() -> HashMap<KeyBind, Action> {
     bind!([Ctrl, Shift], Key::Character("7".into()), TabActivate6);
     bind!([Ctrl, Shift], Key::Character("8".into()), TabActivate7);
     bind!([Ctrl, Shift], Key::Character("9".into()), TabActivate8);
+    // Also accept shifted character versions (some systems report these instead of digits with Shift)
+    bind!([Ctrl, Shift], Key::Character("!".into()), TabActivate0);
+    bind!([Ctrl, Shift], Key::Character("@".into()), TabActivate1);
+    bind!([Ctrl, Shift], Key::Character("#".into()), TabActivate2);
+    bind!([Ctrl, Shift], Key::Character("$".into()), TabActivate3);
+    bind!([Ctrl, Shift], Key::Character("%".into()), TabActivate4);
+    bind!([Ctrl, Shift], Key::Character("^".into()), TabActivate5);
+    bind!([Ctrl, Shift], Key::Character("&".into()), TabActivate6);
+    bind!([Ctrl, Shift], Key::Character("*".into()), TabActivate7);
+    bind!([Ctrl, Shift], Key::Character("(".into()), TabActivate8);
 
     // Ctrl+0, Ctrl+-, and Ctrl+= are not special keys for terminals and are free to use
     bind!([Ctrl], Key::Character("0".into()), ZoomReset);
